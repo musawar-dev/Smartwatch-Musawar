@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.logo {
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: #ff6600;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px;
+    flex-wrap: wrap;
+}
+.hero-text {
+    max-width: 500px;
+}
+.hero-text h1 {
+    font-size: 2.5rem;
+}
+.hero-text p {
+    margin: 15px 0;
+}
+.hero-img img {
+    width: 350px;
+    border-radius: 20px;
+}
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #ff6600;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.btn:hover {
+    background: #e65c00;
+}
+
+/* Features */
+.features {
+    text-align: center;
+    padding: 50px 20px;
+    background: #f9f9f9;
+}
+.feature-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.feature-card {
+    background: #fff;
+    padding: 20px;
+    margin: 15px;
+    width: 300px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+.feature-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Pricing */
+.pricing {
+    text-align: center;
+    padding: 50px 20px;
+}
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.price-card {
+    background: #fff;
+    padding: 20px;
+    margin: 15px;
+    width: 250px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, background 0.3s;
+}
+.price-card:hover {
+    transform: scale(1.05);
+}
+.price {
+    font-size: 1.8rem;
+    margin: 10px 0;
+}
+.popular {
+    border: 2px solid #ff6600;
+}
+
+/* Contact */
+.contact {
+    padding: 50px 20px;
+    text-align: center;
+    background: #f9f9f9;
+}
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+input, textarea {
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+button {
+    border: none;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #333;
+    color: #fff;
+}
+
+.social a {
+    margin: 0 10px;
+    color: #fff;
+    font-size: 1.2rem;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .hero {
+        flex-direction: column;
+    }
+}
